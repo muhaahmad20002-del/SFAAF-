@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop — SFAAF Multi Brand</title>
+  <meta name="description" content="Shop stitched & unstitched suits, Eid collection, winter wear, men & kids fashion at SFAAF Multi Brand.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="announcement-bar">✨ Free delivery on orders above Rs. 5,000 &nbsp;|&nbsp; WhatsApp: +92 300 0000000</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo"><a href="index.html"><span class="logo-main">SFAAF</span><span class="logo-sub">Multi Brand</span></a></div>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li class="has-dropdown"><a href="shop.html" class="active">Shop</a>
+          <div class="dropdown-menu">
+            <a href="shop.html?filter=new">New Arrivals</a>
+            <a href="shop.html?filter=eid">Eid Collection</a>
+            <a href="shop.html?filter=winter">Winter Collection</a>
+            <a href="shop.html?filter=sale">Sale</a>
+            <a href="shop.html?filter=women">Women</a>
+            <a href="shop.html?filter=men">Men</a>
+            <a href="shop.html?filter=kids">Kids</a>
+          </div>
+        </li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="header-icon-btn cart-toggle" onclick="openCart()">
+        <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-count" style="display:none">0</span>
+      </button>
+      <button class="hamburger" onclick="openMobileNav()"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-nav" id="mobile-nav">
+  <button class="mobile-nav-close" onclick="closeMobileNav()">✕</button>
+  <a href="index.html" onclick="closeMobileNav()">Home</a>
+  <a href="shop.html" onclick="closeMobileNav()">All Products</a>
+  <a href="shop.html?filter=new" onclick="closeMobileNav()">New Arrivals</a>
+  <a href="shop.html?filter=eid" onclick="closeMobileNav()">Eid Collection</a>
+  <a href="shop.html?filter=winter" onclick="closeMobileNav()">Winter Collection</a>
+  <a href="shop.html?filter=sale" onclick="closeMobileNav()">Sale</a>
+  <a href="shop.html?filter=men" onclick="closeMobileNav()">Men</a>
+  <a href="shop.html?filter=kids" onclick="closeMobileNav()">Kids</a>
+  <a href="about.html" onclick="closeMobileNav()">About Us</a>
+  <a href="contact.html" onclick="closeMobileNav()">Contact</a>
+</nav>
+
+<!-- Page Hero -->
+<div class="page-hero">
+  <div class="breadcrumb">
+    <a href="index.html">Home</a>
+    <span>/</span>
+    <span id="breadcrumb-label">Shop</span>
+  </div>
+  <h1 id="page-title">Our Collection</h1>
+  <p id="page-subtitle">Discover stitched & unstitched eastern fashion for every occasion</p>
+</div>
+
+<!-- Shop Content -->
+<section>
+  <div class="container">
+
+    <!-- Filter Bar -->
+    <div class="filter-bar">
+      <div class="filter-tabs">
+        <button class="filter-tab active" data-filter="all">All</button>
+        <button class="filter-tab" data-filter="new">New Arrivals</button>
+        <button class="filter-tab" data-filter="eid">Eid Collection</button>
+        <button class="filter-tab" data-filter="winter">Winter</button>
+        <button class="filter-tab" data-filter="women">Women</button>
+        <button class="filter-tab" data-filter="men">Men</button>
+        <button class="filter-tab" data-filter="kids">Kids</button>
+        <button class="filter-tab" data-filter="sale">Sale</button>
+        <button class="filter-tab" data-filter="stitched">Stitched</button>
+        <button class="filter-tab" data-filter="unstitched">Unstitched</button>
+      </div>
+      <div style="display:flex;align-items:center;gap:12px">
+        <span id="product-count" style="font-size:13px;color:var(--stone)"></span>
+        <select class="sort-select" id="sort-select">
+          <option value="">Sort: Default</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="newest">New First</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Products -->
+    <div class="products-grid" id="shop-grid"></div>
+
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo"><span class="logo-main">SFAAF</span><span class="logo-sub">Multi Brand</span></div>
+        <p class="footer-desc">Premium Pakistani eastern clothing. Stitched & unstitched suits for women, men and kids.</p>
+        <div class="footer-social">
+          <a class="social-link" href="#" target="_blank">f</a>
+          <a class="social-link" href="#" target="_blank">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">All Products</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Collections</h4>
+        <ul>
+          <li><a href="shop.html?filter=eid">Eid Collection</a></li>
+          <li><a href="shop.html?filter=winter">Winter Collection</a></li>
+          <li><a href="shop.html?filter=men">Men</a></li>
+          <li><a href="shop.html?filter=kids">Kids</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p style="font-size:13px;line-height:2">
+          📍 Main Market, Lahore<br>
+          📞 +92 300 0000000<br>
+          ✉️ sfaafbrand@gmail.com
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 SFAAF Multi Brand. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<a class="whatsapp-fab" href="https://wa.me/923000000000" target="_blank">
+  <svg width="28" height="28" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+</a>
+
+<div class="cart-overlay-bg" id="cart-overlay" onclick="closeCart()"></div>
+<div class="cart-drawer" id="cart-drawer">
+  <div class="cart-header">
+    <h3>Your Cart</h3>
+    <button onclick="closeCart()" style="font-size:22px;color:var(--stone);background:none;border:none;cursor:pointer">✕</button>
+  </div>
+  <div class="cart-items" id="cart-items"></div>
+  <div class="cart-footer">
+    <div class="cart-total"><span>Total</span><span id="cart-total">Rs. 0</span></div>
+    <button class="btn btn-primary btn-full" onclick="checkoutWhatsApp()">Order via WhatsApp</button>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modal-overlay">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div class="modal-image"><img id="modal-img" src="" alt=""></div>
+    <div class="modal-info">
+      <span id="modal-type" style="font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);font-weight:600"></span>
+      <h2 id="modal-name" style="font-size:28px;margin:8px 0 16px"></h2>
+      <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px">
+        <span id="modal-price" style="font-size:22px;font-weight:700;color:var(--burgundy)"></span>
+        <span id="modal-orig-price" style="font-size:14px;color:var(--stone);text-decoration:line-through;display:none"></span>
+        <span id="modal-discount" style="font-size:11px;background:var(--gold-pale);padding:3px 8px;font-weight:600;display:none"></span>
+      </div>
+      <p id="modal-desc" style="font-size:14px;color:var(--charcoal-light);line-height:1.8;margin-bottom:24px"></p>
+      <label style="font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:600">Select Size</label>
+      <div id="modal-sizes" class="size-options"></div>
+      <label style="font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:600">Select Color</label>
+      <div id="modal-colors" class="color-chips"></div>
+      <button class="btn btn-primary btn-full" onclick="addCurrentToCart()" style="margin-top:8px">Add to Cart</button>
+      <button class="btn btn-dark btn-full" onclick="checkoutWhatsApp()" style="margin-top:12px">Order via WhatsApp</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+<script>
+  // Read URL params
+  const urlParams = new URLSearchParams(window.location.search);
+  const filterParam = urlParams.get('filter');
+
+  const titles = {
+    new: { title: 'New Arrivals', subtitle: 'Fresh styles just landed in our store' },
+    eid: { title: 'Eid Collection 2025', subtitle: 'Celebrate in style with our festive ensembles' },
+    winter: { title: 'Winter Collection', subtitle: 'Cosy luxury for the colder months' },
+    sale: { title: 'Sale', subtitle: 'Incredible savings on premium eastern wear' },
+    women: { title: "Women's Collection", subtitle: 'Stitched & unstitched suits for every woman' },
+    men: { title: "Men's Collection", subtitle: 'Kurtas, sherwanis & more for the modern man' },
+    kids: { title: "Kids' Collection", subtitle: 'Adorable eastern wear for your little ones' },
+    stitched: { title: 'Stitched Collection', subtitle: 'Ready-to-wear outfits, crafted to perfection' },
+    unstitched: { title: 'Unstitched Collection', subtitle: 'Premium fabrics, tailored your way' }
+  };
+
+  if (filterParam && titles[filterParam]) {
+    document.getElementById('page-title').textContent = titles[filterParam].title;
+    document.getElementById('page-subtitle').textContent = titles[filterParam].subtitle;
+    document.getElementById('breadcrumb-label').textContent = titles[filterParam].title;
+    document.title = `${titles[filterParam].title} — SFAAF Multi Brand`;
+  }
+
+  // Init shop grid
+  function loadShop(tag, sort) {
+    let products = tag && tag !== 'all' ? getProductsByTag(tag) : PRODUCTS;
+    if (sort === 'price-asc') products = [...products].sort((a, b) => a.price - b.price);
+    else if (sort === 'price-desc') products = [...products].sort((a, b) => b.price - a.price);
+    const grid = document.getElementById('shop-grid');
+    grid.innerHTML = products.length
+      ? products.map(buildProductCard).join('')
+      : `<div style="grid-column:1/-1;text-align:center;padding:80px;color:var(--stone)">No products found.</div>`;
+    document.getElementById('product-count').textContent = `${products.length} products`;
+    observeFadeIns();
+  }
+
+  // Set active filter from URL
+  if (filterParam) {
+    document.querySelectorAll('.filter-tab').forEach(t => {
+      t.classList.toggle('active', t.dataset.filter === filterParam);
+    });
+  }
+
+  loadShop(filterParam || 'all');
+
+  // Filter clicks
+  document.querySelectorAll('.filter-tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      document.querySelectorAll('.filter-tab').forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+      const sort = document.getElementById('sort-select').value;
+      loadShop(tab.dataset.filter, sort);
+    });
+  });
+
+  document.getElementById('sort-select').addEventListener('change', function() {
+    const activeTag = document.querySelector('.filter-tab.active')?.dataset.filter;
+    loadShop(activeTag, this.value);
+  });
+</script>
+</body>
+</html>
